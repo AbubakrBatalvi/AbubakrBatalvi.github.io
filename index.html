@@ -3090,7 +3090,12 @@ const PROJECTS=[
   desc:'Self-driving systems are built for paved roads and hand control back to a person when the ground gets rough. TrXon is an early-stage start-up building navigation software for off-road vehicles in farming, mining and disaster response, where a path has to be planned on uneven ground with no lane markings.',
   math:'<b>The math:</b> the vehicle’s sensors pick out checkpoints along both edges of a trail. I fit a smooth curve through each edge and average the two to get a centre line to drive, which is where several of the interpolation pages in this lab come from.',
   team:'Co-founded with Rodrigo Cartagena.',
-  links:[],rel:['windowed-interpolation','kernel-regression','chebyshev']}];
+  links:[],rel:['windowed-interpolation','kernel-regression','chebyshev']},
+ {kind:'Rediscoveries · known results I reached on my own before I knew their names · May 2026',
+  title:'Rediscoveries: the primes and the zeta zeros as a frequency pair',
+  desc:'I keep a log of results I worked out independently and later found were already known. The one I am proudest of came from treating the primes as a signal. After switching to log coordinates, the frequencies hidden in the primes lined up with the heights of the zeros of the Riemann zeta function. This turned out to be Riemann’s explicit formula from 1859, in the form von Mangoldt proved in 1895. I did not discover anything new here; what I value is that I followed the structure of the problem to the right place.',
+  math:'<b>The known result:</b> ψ(x) = x − Σ<sub>ρ</sub> x<sup>ρ</sup>/ρ − ln 2π − ½ ln(1 − x<sup>−2</sup>), summed over the nontrivial zeros ρ = β + iγ. Each zero contributes a term of size x<sup>β</sup> that oscillates like cos(γ ln x), so in the variable ln x every zero is a frequency γ. The “Zeta zeros from primes” graph runs the same relation in the other direction, rebuilding the count of zeros from a sum over primes.',
+  links:[],rel:['zeta','zeta-voronoi']}];
 const CONTACT=[['Email','abubakrbatalvi@gmail.com','mailto:abubakrbatalvi@gmail.com'],['LinkedIn','in/abubakrbatalvi','https://www.linkedin.com/in/abubakrbatalvi'],['Medium','@abubakrbatalvi','https://medium.com/@abubakrbatalvi']];
 const simIdx=id=>SIMS.findIndex(s=>s.id===id);
 function homeImgs(){if(typeof THUMBS==='undefined')return;const k=LIGHT?'l':'d';
